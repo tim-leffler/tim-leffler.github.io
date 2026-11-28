@@ -53,7 +53,7 @@ a:hover { color: var(--green); }
   gap: 64px;
   align-items: start;
 }
-.eyebrow, .section-kicker, .card-label {
+.eyebrow, .card-label {
   margin: 0 0 12px;
   color: var(--green);
   font-size: .76rem;
@@ -103,14 +103,13 @@ h3 { margin: 8px 0 10px; font-size: clamp(1.25rem, 2vw, 1.6rem); letter-spacing:
 .current-roles { margin: 28px 0 0; color: var(--muted); font-size: .92rem; }
 
 .section { padding-block: 72px; scroll-margin-top: 64px; border-top: 1px solid var(--line); }
-.section-muted { background: var(--white); }
 .two-column { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 96px; }
-.body-copy { color: var(--muted); font-size: 1.08rem; }
+.about-content .body-copy { max-width: 780px; }
+.about-content h2 { margin-bottom: 24px; }
+.body-copy { color: var(--muted); font-size: 1.02rem; }
 .body-copy p:first-child { margin-top: 0; }
 .personal-note {
-  margin-top: 30px;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
+  margin-top: 24px;
   font-size: .96rem;
 }
 .personal-note strong { color: var(--ink); }
@@ -120,7 +119,7 @@ h3 { margin: 8px 0 10px; font-size: clamp(1.25rem, 2vw, 1.6rem); letter-spacing:
   justify-content: space-between;
   gap: 40px;
   margin-bottom: 48px;
-  padding-bottom: 24px;
+  padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
 .section-heading > p { margin: 0; color: var(--muted); text-align: right; }
@@ -145,7 +144,6 @@ h3 { margin: 8px 0 10px; font-size: clamp(1.25rem, 2vw, 1.6rem); letter-spacing:
 .exhibit-link:hover { background: var(--green); color: var(--white); }
 
 .section-accent { background: var(--white); color: var(--ink); }
-.section-accent .section-kicker { color: var(--green); }
 .cv-panel { display: flex; align-items: end; justify-content: space-between; gap: 64px; }
 .cv-panel p { margin-bottom: 0; color: var(--muted); }
 .cv-actions { min-width: 165px; display: grid; gap: 14px; }
